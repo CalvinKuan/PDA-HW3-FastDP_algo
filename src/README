@@ -1,0 +1,21 @@
+--How to Compile
+In "HW3/src/" , enter following commands:
+$ make
+An executable file "hw2" will be generated in "HW/bin/".
+
+If you want to remove it, please enter following command:
+$ make clean
+
+
+--How to Run
+Usage:
+Run all the testcase using:
+$ make run
+Run all the testcase public1 using:
+$ make run1
+Run all the testcase public2 using:
+$ make run2
+Run all the testcase public3 using:
+$ make run3
+Run all the testcase public4 using:
+$ make run4
